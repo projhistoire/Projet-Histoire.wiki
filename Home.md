@@ -1,1 +1,3 @@
-Welcome to the Projet-Histoire wiki!
+**Phase exploratoire **
+
+[Liste des astronautes](https://github.com/projhistoire/Projet-Histoire/wiki/Liste-des-astronautes)
