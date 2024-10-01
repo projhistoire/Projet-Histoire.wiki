@@ -27,14 +27,13 @@ Lieu
 
 Missions
 
-* vol accomplis
+* nombre de vol(s) accomplis
+* premier vol
+* dernier vol
 * date de la mission
 * durée totale dans l'espace
 * durée sortie extravéhiculaire
 * nombre de vol(s)
-* premier vol
-* dernier vol
-
 
 Relations entre objets
 
