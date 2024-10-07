@@ -33,7 +33,7 @@ Missions
 * date de la mission
 * durée totale dans l'espace
 * durée sortie extravéhiculaire
-* nombre de vol(s)
+
 
 Relations entre objets
 
