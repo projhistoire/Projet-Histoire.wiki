@@ -4,7 +4,9 @@ Questions de recherche
 
 * Comment les caractéristiques des astronautes ont-elles changé au fil des années (âge, sexe, nationalité, parcours éducatif, lieux de formation)?
 
-* Les collaborations internationales entre astronautes se sont-elles intensifiées au fil du temps?
+* Le nombre de vol par astronaute a-t-il augmenté ou diminué à travers le temps ? 
+
+* Quelle est la proportion d’astronautes qui a effectué une sortie extravéhiculaire ? 
 
 * Les centres de formation et d'entraînement des astronautes ont-ils changé au fil des décennies?
 
