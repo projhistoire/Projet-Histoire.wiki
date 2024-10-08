@@ -1,6 +1,6 @@
-Objets
+# Objets (avec leurs propriétés)
 
-Personne
+## Personne
 
 * nom
 * sexe
@@ -11,20 +11,20 @@ Personne
 * occupation
 * Actif ou retraité?
 
-Organisation
+## Organisation
 
 * nom
 * type
 * siège
 * fondation
 
-Lieu
+## Lieu
 
 * nom
 * type
 * coordonnées géographiques
 
-Missions
+## Missions
 
 * nombre de vol(s) accomplis
 * date premier vol
@@ -33,7 +33,7 @@ Missions
 * durée sortie extravéhiculaire
 
 
-Relations entre objets
+## Relations entre objets
 
 * personne est née dans lieu
 * personne est élève de personne
