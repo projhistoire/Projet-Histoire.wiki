@@ -6,10 +6,9 @@ Personne
 * sexe
 * date de naissance
 * lieu de naissance
-* origine
+* nationalité
 * formation
 * occupation
-* publications
 * Actif ou retraité?
 
 Organisation
@@ -28,9 +27,8 @@ Lieu
 Missions
 
 * nombre de vol(s) accomplis
-* premier vol
-* dernier vol
-* date de la mission
+* date premier vol
+* date dernier vol
 * durée totale dans l'espace
 * durée sortie extravéhiculaire
 
@@ -40,5 +38,4 @@ Relations entre objets
 * personne est née dans lieu
 * personne est élève de personne
 * personne est membre de organisation
-* oeuvre a pour auteur personne
-* oeuvre a lieu de publication
+
