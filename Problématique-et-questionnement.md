@@ -1,6 +1,6 @@
-Problématique
+# Problématique
 
-Questions de recherche 
+# Questions de recherche 
 
 * Comment les caractéristiques des astronautes ont-elles changé au fil des années (âge, sexe, nationalité, parcours éducatif, lieux de formation)?
 
