@@ -24,7 +24,7 @@
 * type
 * coordonnées géographiques
 
-## Missions
+## Missions spatiales
 
 * nombre de vol(s) accomplis
 * date premier vol
@@ -35,9 +35,17 @@
 
 # Relations entre objets
 
+## Missions spatiales
+
+* mission est poursuivie par personne
+
+## Informations socio-démographiques
+
 * personne est née dans lieu
 * personne est élève de personne
 * personne est membre de organisation
+* Personne a poursuivi formation
+* personne est collègue de personne
 
 
 
