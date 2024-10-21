@@ -2,7 +2,7 @@
 
 Tout être humain.
 
-## Propriétés
+###  Propriétés
 
 Nom standard, notice, le genre, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
 
