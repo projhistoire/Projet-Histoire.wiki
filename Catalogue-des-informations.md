@@ -33,9 +33,11 @@
 * durée sortie extravéhiculaire
 
 
-## Relations entre objets
+#Relations entre objets
 
 * personne est née dans lieu
 * personne est élève de personne
 * personne est membre de organisation
+
+
 
