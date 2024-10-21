@@ -1,5 +1,7 @@
 # Le champ des astronautes du XX au XXIe siècle
 
+Ce projet a pour objectif d’analyser l'évolution des profils des astronautes au fil du temps, en tenant compte de leur âge, sexe, nationalité, parcours académique et des lieux de formation. Il examine également l'évolution du nombre de missions spatiales par astronaute, en identifiant les tendances à la hausse ou à la baisse. Une attention particulière est portée à la proportion d'astronautes ayant participé à des sorties extravéhiculaires. En parallèle, l’étude explore les changements dans les centres de formation et d'entraînement au cours des décennies, ainsi que les périodes marquées par une augmentation significative du nombre d’astronautes.
+
 ## Phase exploratoire 
 
 * [Problématique et questionnement](https://github.com/projhistoire/Projet-Histoire/wiki/Probl%C3%A9matique-et-questionnement)
