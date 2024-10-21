@@ -1,6 +1,6 @@
 # Problématique
 
-À travers une approche exploratoire, ce projet a pour but de développer un modèle du champ des astronautes, en s'appuyant sur le concept de "champ" de Pierre Bourdieu. Il s’agira de construire une représentation simplifiée des rôles et positions des astronautes, de leurs liens avec diverses agences spatiales, ainsi que des interactions entre ces entités. Nous tenterons également d’esquisser un modèle montrant l’évolution de cette structure au fil du temps. En complément, dans le cadre d'une approche prosopographique, nous recueillerons de manière systématique des informations sur les astronautes (origines, formations, missions, etc.) afin de faire ressortir des profils biographiques et des parcours professionnels.
+Ce projet vise à développer, à travers une approche exploratoire, un modèle du champ des astronautes basé sur le concept de "champ" de Pierre Bourdieu. Nous recueillerons systématiquement des données sur les astronautes (sexe, formations, missions, etc.) dans le cadre d'une démarche prosopographique, afin de mettre en évidence des profils biographiques et des trajectoires professionnelles. L’objectif est de créer une représentation simplifiée des rôles et positions des astronautes, de leurs affiliations avec les agences spatiales, ainsi que des relations entre ces entités. Par ailleurs, nous tenterons de déterminer l'évolution de ce domaine à travers le temps
 
 # Questions de recherche 
 
