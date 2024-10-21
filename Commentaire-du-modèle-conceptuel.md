@@ -4,11 +4,23 @@ Tout être humain.
 
 ###  Propriétés
 
-Nom standard, notice, le genre, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
+Nom standard, notice, le sexe, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
+
+# Formation
+
+Type de formation qui a été suivie par une personne dans une institution (universitaire ou autre).
+
+# Mission
+
+Mission spatiale qui a été effectuée par une personne. 
+
+# Membership 
+
+Le fait pour une personne d'appartenir à une organisation pendant une période donnée.
 
 # Occupation
 
-Un métier ou tout autre type d'occupation Il s'agit d'une classe objet (persistent item)
+Un métier ou tout autre type d'occupation. 
 
 ### Propriétés
 
@@ -29,10 +41,6 @@ Exemple: "Kepler was a mathematics teacher at a seminary school in Graz" (Wikipe
 Une Pursuit peut comprend une et une seule personne, une et une seule occupation (ces deux relations sont nécessaires) et éventuellement on peut associer une (et une seule) organisation auprès de laquelle l'activité est exercée.
 
 Si plusieurs organisation sont concernées par une activité, plusieurs individus de la classe Pursuit seront créées.
-
-# Tag
-
-Un mot clé qui introduit un classement de recherche, généralement lié au questionnement.
 
 ### Relations 
 
