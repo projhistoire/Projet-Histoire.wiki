@@ -42,6 +42,10 @@ Une Pursuit peut comprend une et une seule personne, une et une seule occupation
 
 Si plusieurs organisation sont concernées par une activité, plusieurs individus de la classe Pursuit seront créées.
 
+# Tag
+
+Un mot clé qui introduit un classement de recherche, généralement lié au questionnement.
+
 ### Relations 
 
 Relation reflexive (d'un classe vers elle même) qui créer une taxonomie (i.e. une hiérarchie) de mots clés, les plus généraux étant les parents ou ancêtres des plus spécifiques.
