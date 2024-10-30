@@ -28,6 +28,11 @@ Cette classe comprend les diverses organisations reconnues dans le domaine de l�
 
 # Geographical place
 
+Représente un lieu ou une localisation spécifique. Ce champ peut contenir des informations telles que :
+
+    Le nom du lieu (par exemple, une ville, un pays, une région).
+    Les coordonnées géographiques (latitude et longitude) pour une précision accrue.
+
 # Geographical place type 
 
 # Membership 
