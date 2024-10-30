@@ -2,13 +2,13 @@
 
 Tout être humain.
 
-# Appellation
-
-Cette classe regroupe les différents noms qu'une personne peut utiliser en dehors de son nom d'état civil, comme un nom à usage professionnel par exemple.
-
 ###  Propriétés
 
 Nom standard, notice, le sexe, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
+
+# Appellation
+
+Cette classe regroupe les différents noms qu'une personne peut utiliser en dehors de son nom d'état civil, comme un nom à usage professionnel par exemple.
 
 # Formation
 
