@@ -33,7 +33,6 @@ Représente un lieu ou une localisation spécifique. Ce champ peut contenir des 
 Le nom du lieu (par exemple, une ville, un pays, une région).
 Les coordonnées géographiques (latitude et longitude) pour une précision accrue.
 
-# Geographical place type 
 
 # Membership 
 
