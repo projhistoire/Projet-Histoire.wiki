@@ -2,6 +2,10 @@
 
 Tout être humain.
 
+# Appellation
+
+Cette classe regroupe les différents noms qu'une personne peut utiliser en dehors de son nom d'état civil, comme un nom à usage professionnel par exemple.
+
 ###  Propriétés
 
 Nom standard, notice, le sexe, éventuellement la date de mort. Il s'agit d'une classe objet (persistent item)
@@ -13,6 +17,18 @@ Type de formation qui a été suivie par une personne dans une institution (univ
 # Mission
 
 Mission spatiale qui a été effectuée par une personne. 
+
+# Time in space
+
+Temps dans l'espace au cours d'une mission au total ou en dehors d'un véhicule.
+
+# Organisation
+
+Cette classe comprend les diverses organisations reconnues dans le domaine de l’exploration spatiale et la formation des astronautes, jouant un rôle dans la conception, l'entraînement, la diffusion des connaissances et la préparation aux missions spatiales. On y retrouve notamment les agences spatiales, les centres de recherche, les programmes d'entraînement, ainsi que les entreprises spécialisées en technologies spatiales.
+
+# Geographical place
+
+# Geographical place type 
 
 # Membership 
 
@@ -49,4 +65,6 @@ Un mot clé qui introduit un classement de recherche, généralement lié au que
 ### Relations 
 
 Relation reflexive (d'un classe vers elle même) qui créer une taxonomie (i.e. une hiérarchie) de mots clés, les plus généraux étant les parents ou ancêtres des plus spécifiques.
+
+
 
