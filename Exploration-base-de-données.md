@@ -1,6 +1,6 @@
 # Requêtes d'exploration
 
-Sélection de la table pursuit, cette requête permet d'afficher la table pursuit en jointure avec la table person: 
+Sélection de la table pursuit, cette requête permet d'afficher la table pursuit en jointure avec la table person (colonne des identifiants des personnes) : 
 
 ```
 SELECT 
