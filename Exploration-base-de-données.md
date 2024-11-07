@@ -1,6 +1,6 @@
 # Requêtes d'exploration
 
-Sélection de la table person, cette requête permet d'afficher la table person en jointure avec la table pursuit : 
+Sélection de la table person, cette requête permet d'afficher la table person en jointure avec la table pursuit, cela permet ainsi de savoir quelle personne poursuit quelle activité : 
 
 ```
 SELECT p.pk_person,
