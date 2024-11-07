@@ -15,3 +15,8 @@ Ce projet a pour objectif d’analyser l'évolution des profils des astronautes 
 * [Commentaire du modèle conceptuel](https://github.com/projhistoire/Projet-Histoire/wiki/Commentaire-du-mod%C3%A8le-conceptuel)
 * [Modèle logique ou relationnel](https://github.com/projhistoire/Projet-Histoire/wiki/Mod%C3%A8le-logique-ou-relationnel)
 
+
+### Exploration de la base de données
+
+# [Exploration base de données](https://github.com/projhistoire/Projet-Histoire/wiki/Exploration-base-de-donn%C3%A9es)
+
