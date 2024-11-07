@@ -23,4 +23,17 @@ ON
     pursuit.fk_person = person.pk_person;
 ```
 
+Cette deuxième requête permet de joindre les noms des organisations avec leur emplacement géographique respectifs : 
+
+```
+SELECT o.pk_organisation,
+       o.name AS organisation_name,
+       gp.name AS place_name,
+       gp.longitude,
+       gp.latitude
+  FROM organisation o
+  JOIN geographical_place gp ON o.fk_geographical_place = gp.pk_geographical_place
+
+```
+
 
