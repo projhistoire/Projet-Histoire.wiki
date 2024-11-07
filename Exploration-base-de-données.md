@@ -1,6 +1,6 @@
 # Requêtes d'exploration
 
-Sélection de la table pursuit, cette requête permet d'afficher la table pursuit avec les personnes ainsi que les occupations
+Sélection de la table pursuit, cette requête permet d'afficher la table pursuit avec les personnes ainsi que les occupations:
 
 ```
 SELECT 
