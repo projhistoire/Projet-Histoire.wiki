@@ -9,7 +9,6 @@ SELECT
     end_date,
     fk_person,
     fk_occupation,
-    fk_geo_place
 FROM pursuit;
 ```
 
