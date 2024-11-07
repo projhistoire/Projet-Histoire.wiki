@@ -9,7 +9,7 @@ SELECT
     end_date,
     fk_person,
     fk_occupation,
-FROM pursuit;
+FROM pursuit
 ```
 
 
