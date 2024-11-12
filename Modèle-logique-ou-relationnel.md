@@ -6,7 +6,7 @@ mission(pk_mission, name, begin date, end date, fk_mission)
 
 time in space(pk_time_space, total time of flight in space, time in space out of vehicule, fk_time_space)
 
-membership(pk_membership, begin date, end date)
+membership(pk_membership, begin date, end date, fk_person, fk_organisation)
 
 appellation(pk_appellation, pk_person, name, sources, notes)
 
