@@ -18,6 +18,8 @@ pursuit(pk_pursuit, fk_person, fk_occupation, fk_organisation, begin_date, end_d
 
 organisation(pk_organisation, fk_geographical_place, name, definition, notes)
 
+organisation_tag(pk_organisation_tag, fk_tag, fk_organisation)
+
 occupation(pk_occupation, name, definition, notes)
 
 geographical_place(pk_geographical_place, name, definition, longitude,latitude, fk_geographical_place_type, notes)
