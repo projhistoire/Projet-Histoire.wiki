@@ -4,6 +4,10 @@ Ce projet vise à développer, à travers une approche exploratoire, un modèle 
 
 # Questions de recherche 
 
+* Comment le parcours individuel des astronautes influe-t-il sur leur sélection pour des missions spatiales ?
+
+* Comment le parcours des astronautes impacte-t-il la durée des vols effectués ?
+
 * Comment les caractéristiques des astronautes ont-elles changé au fil des années (âge, sexe, nationalité, parcours éducatif, lieux de formation)?
 
 * Le nombre de vols par astronaute a-t-il augmenté ou diminué au fil du temps ?
