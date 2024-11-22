@@ -69,4 +69,18 @@ SELECT o.pk_organisation,
 
 ```
 
+Même requête avec la fonction view : 
+
+```
+CREATE VIEW v_person_pursuit AS
+SELECT o.pk_organisation,
+       o.name AS organisation_name,
+       gp.name AS place_name,
+       gp.longitude,
+       gp.latitude
+  FROM organisation o
+  JOIN geographical_place gp ON o.fk_geographical_place = gp.pk_geographical_place
+
+```
+
 
