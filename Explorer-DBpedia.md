@@ -191,6 +191,67 @@ WHERE {
   }
 ```
 
+### Les propriétés
+
+**Liste des propriétés sortantes **
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT ?p1 (COUNT(*) as ?eff)
+WHERE { 
+    {
+          {dbr:List_of_astronauts_by_name ?p ?o1.}
+      UNION
+          {dbr:List_of_physicists ?p ?o1.}
+      UNION
+          {?o1 ?p dbr:physicists.}
+      UNION
+          {?o1 ?p dbr:astronauts.}
+      UNION
+          {?o1 ?p dbr:biologists.}   
+    }
+?o1 a dbo:Person;
+dbp:birthDate | dbo:birthDate ?birthDate;
+    ?p1 ?o2.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+FILTER ( (?birthYear >= 1934  )) 
+  }
+GROUP BY ?p1
+ORDER BY DESC(?eff)
+
+```
+
+**Liste des propriétés entrantes **
+
+```
+PREFIX dbr: <http://dbpedia.org/resource/>
+PREFIX dbo: <http://dbpedia.org/ontology/>
+SELECT ?p1 (COUNT(*) as ?eff)
+WHERE { 
+    {
+          {dbr:List_of_astronauts_by_name ?p ?o1.}
+      UNION
+          {dbr:List_of_physicists ?p ?o1.}
+      UNION
+          {?o1 ?p dbr:physicists.}
+      UNION
+          {?o1 ?p dbr:astronauts.}
+      UNION
+          {?o1 ?p dbr:biologists.}
+    }
+?o1 a dbo:Person;
+dbp:birthDate | dbo:birthDate ?birthDate.
+?o2 ?p1 ?o1.
+BIND(xsd:integer(SUBSTR(STR(?birthDate), 1, 4)) AS ?birthYear)
+FILTER ( (?birthYear >= 1934  )) 
+  }
+GROUP BY ?p1
+ORDER BY DESC(?eff)
+
+```
+
+
 ### Propriétés au 22 novembre 2024
 
 Lieu de naissance : http://dbpedia.org/ontology/birthPlace (Effectifs 794)
