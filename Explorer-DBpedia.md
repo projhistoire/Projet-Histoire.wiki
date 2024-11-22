@@ -1,6 +1,6 @@
 # Requêtes d'exploration
 
-## Occupation : astronaute
+### Occupation : astronaute
 
 ```
 PREFIX dbr: <http://dbpedia.org/resource/>
