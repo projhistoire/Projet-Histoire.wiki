@@ -22,7 +22,8 @@ PREFIX dbo: <http://dbpedia.org/ontology/>
 PREFIX dbp: <http://dbpedia.org/property/>
 SELECT (COUNT(*) as ?effectif)
 WHERE { ?thing_1 dbo:occupation dbr:Astronaut .
-      }```
+      }
+```
 
 
 
