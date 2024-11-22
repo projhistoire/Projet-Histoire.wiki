@@ -26,7 +26,7 @@ FROM person p
 INNER JOIN pursuit purs ON p.pk_person = purs.fk_person
 ```
 
-* Même fonctions avec la requête view
+* Mêmes fonctions avec la requête view
 
 ```
 CREATE VIEW v_person_pursuit AS
