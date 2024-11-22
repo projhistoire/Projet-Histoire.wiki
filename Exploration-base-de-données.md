@@ -26,7 +26,7 @@ FROM person p
 INNER JOIN pursuit purs ON p.pk_person = purs.fk_person
 ```
 
-Cette deuxième requête permet de joindre les noms des organisations avec leur emplacement géographique respectifs : 
+Cette deuxième requête permet d'associer les noms des organisations à leurs emplacements géographiques respectifs.
 
 ```
 SELECT o.pk_organisation,
