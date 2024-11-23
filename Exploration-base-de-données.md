@@ -9,7 +9,7 @@ JOIN appellation a ON o.pk_occupation = a.pk_appellation
 ORDER BY o.name ASC
 ```
 
-* Mêmes fonctions avec la requête view
+Mêmes fonctions avec la requête view
 
 ```
 CREATE VIEW occupation_appellation_view AS
@@ -47,5 +47,20 @@ SELECT o.pk_organisation,
   JOIN geographical_place gp ON o.fk_geographical_place = gp.pk_geographical_place
 
 ```
+
+* Requête qui lie la table person à la table appellation afin de savoir quelle personne a quelle appellation : 
+
+```
+SELECT 
+    p.pk_person,
+    p.name AS person_name,
+    p.sex,
+    p.death_date,
+    a.name AS appellation_name
+FROM person p
+LEFT JOIN appellation a ON p.fk_appellation = a.pk_appellation;
+
+```
+
 
 
