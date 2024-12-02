@@ -119,6 +119,20 @@ FROM person p
 LEFT JOIN appellation a ON p.fk_appellation = a.pk_appellation;
 
 ```
+* Même requête avec la fonction view : 
 
+```
+CREATE VIEW person_appellation_view AS
+SELECT 
+    p.pk_person,
+    p.name AS person_name,
+    p.sex,
+    p.death_date,
+    a.name AS appellation_name
+FROM person p
+LEFT JOIN appellation a ON p.fk_appellation = a.pk_appellation;
+
+
+```
 
 
