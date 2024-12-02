@@ -58,22 +58,26 @@ INNER JOIN pursuit purs ON p.pk_person = purs.fk_person;
 ```
 
 
-* Sélection de la table occupation avec la table appellation afin de déterminer qui a occupé quelle occupation : 
+* Sélection de la table occupation avec la table person afin de déterminer qui a occupé quelle occupation : 
 
 ```
-SELECT o.name AS occupation_name, a.name AS appellation_name
+SELECT 
+    o.label AS occupation_label, 
+    a.name AS person_name
 FROM occupation o
-JOIN appellation a ON o.pk_occupation = a.pk_appellation
+JOIN person a ON o.pk_occupation = a.pk_person
 ORDER BY o.name ASC
 ```
 
 Mêmes fonctions avec la requête view
 
 ```
-CREATE VIEW occupation_appellation_view AS
-SELECT o.name AS occupation_name, a.name AS appellation_name
+CREATE VIEW occupation_person_view AS
+SELECT 
+    o.label AS occupation_label, 
+    a.name AS person_name
 FROM occupation o
-JOIN appellation a ON o.pk_occupation = a.pk_appellation
+JOIN person a ON o.pk_occupation = a.pk_person
 ORDER BY o.name ASC
 ```
 
