@@ -4,7 +4,8 @@
 
 # Distributions des astronautes par nationalité et diagramme de densité (violin-plot) montrant la distribution au fil du temps.
 
-![graphique_barh](https://github.com/user-attachments/assets/fe190ece-1a46-404a-bdc6-ef54faa7b053)
+
+![Graphique barh](https://github.com/user-attachments/assets/92c66675-a734-46df-b309-7b23a0b751ac)
 
 
 ![graphique_violinplot(1)](https://github.com/user-attachments/assets/fa3be971-01e9-4de5-8207-1fd7ab12f282)
