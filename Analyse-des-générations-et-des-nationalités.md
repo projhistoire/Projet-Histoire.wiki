@@ -14,5 +14,7 @@ Ce graphique présente, sur l'axe des X, les effectifs d'astronautes de notre ba
 
 ![graphique_violinplot(1)](https://github.com/user-attachments/assets/fa3be971-01e9-4de5-8207-1fd7ab12f282)
 
+Ce graphique montre sur l’axe des X l’année de naissance des astronautes et sur l’axe des Y leurs nationalités respectives. Il permet de rendre compte de la densité d’astronautes nés en fonction des années, tout en illustrant la répartition de cette densité à travers les différentes nationalités.
+
 
 
