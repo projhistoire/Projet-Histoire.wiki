@@ -1,6 +1,6 @@
 person(pk_person, name, definition, sex, death_date, fk_birth, notes)
 
-formation(pk_formation, name, begin date, end date, type of formation)
+formation(pk_formation, name, begin date, end date, type of formation, fk_person)
 
 mission(pk_mission, name, begin date, end date, fk_mission)
 
