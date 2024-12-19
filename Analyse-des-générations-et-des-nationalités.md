@@ -9,6 +9,8 @@ L'axe des X représente les périodes de 5 ans depuis 1934, tandis que l'axe des
 
 ![Graphique barh](https://github.com/user-attachments/assets/92c66675-a734-46df-b309-7b23a0b751ac)
 
+Ce graphique présente, sur l'axe des X, les effectifs d'astronautes de notre base de données, tandis que l'axe des Y indique les principales nationalités. Il est à noter que nous avons effectué un nettoyage des données afin d'obtenir des résultats unifiés. Par ailleurs, les astronautes dont la nationalité n'est pas connue ne sont pas illustrés sur le graphique. On constate qu'il existe une écrasante majorité d'astronautes américains, avec plus de 250 individus. En deuxième position, les astronautes russes figurent avec plus de 150 individus. Nous observons également que les Français, Allemands et Anglais forment une petite minorité parmi les astronautes de notre base de données, avec moins de 50 individus par nationalité. Enfin, on peut émettre l'hypothèse que cette surreprésentation des astronautes russes et américains est due à la compétition spatiale qui a eu lieu pendant la guerre froide.
+
 
 ![graphique_violinplot(1)](https://github.com/user-attachments/assets/fa3be971-01e9-4de5-8207-1fd7ab12f282)
 
