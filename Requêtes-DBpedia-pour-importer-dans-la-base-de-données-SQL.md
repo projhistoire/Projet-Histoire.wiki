@@ -1,3 +1,5 @@
+Dans le cadre de notre projet, nous avons regroupé ici les différentes requêtes DBpedia utilisées pour collecter les données des astronautes importées dans la base de données, incluant notamment : la liste des astronautes, leurs occupations et leurs nationalités.
+
 # Requête de la liste d'astronautes à importer depuis DBpedia
 
 ```
