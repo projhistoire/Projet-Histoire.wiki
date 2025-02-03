@@ -2,7 +2,7 @@
 
 ![birth_years_plt_20241208](https://github.com/user-attachments/assets/9de4a71c-eb74-4395-83cc-fab547d4c407)
 
-L'axe des X représente les périodes de 5 ans depuis 1934, tandis que l'axe des Y montre le nombre d'astronautes nés pendant chaque période. On observe un pic de naissances d'astronautes entre 1934 et 1969, suivi d'une diminution progressive après 1970. Cette tendance pourrait s'expliquer par divers facteurs, tels qu'une réduction des missions spatiales après l'intensification de la conquête spatiale, ainsi qu'une diminution de la compétition entre les blocs lors de la guerre froide.
+L'axe des X représente les périodes de 5 ans depuis 1934, tandis que l'axe des Y montre le nombre d'astronautes nés pendant chaque période. On observe un pic de naissances d'astronautes entre 1946 et 1951, suivi d'une diminution progressive. Cette tendance pourrait s'expliquer par divers facteurs, tels qu'une réduction des missions spatiales après l'intensification de la conquête spatiale, ainsi qu'une diminution de la compétition entre les blocs lors de la guerre froide.
 
 # Distributions des astronautes par nationalité et diagramme de densité (violin-plot) montrant la distribution au fil du temps
 
