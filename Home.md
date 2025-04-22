@@ -26,5 +26,5 @@ Ce projet a pour objectif d’analyser l'évolution des profils des astronautes 
 ### Analyse des données
 
 * [Distributions naissances et sexes](https://github.com/projhistoire/Projet-Histoire/wiki/Distribution-naissances-et-sexes)
-
+* [Analyse des générations et continents](https://github.com/projhistoire/Projet-Histoire/wiki/G%C3%A9n%C3%A9rations-et-continents)
 
