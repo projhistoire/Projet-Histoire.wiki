@@ -23,3 +23,6 @@ Ce projet a pour objectif d’analyser l'évolution des profils des astronautes 
 * [Requêtes pour l'importation des données depuis DBpedia vers la base de données SQL](https://github.com/projhistoire/Projet-Histoire/wiki/Requ%C3%AAtes-DBpedia-pour-importer-dans-la-base-de-donn%C3%A9es-SQL)
 * [Analyse des naissances et des nationalités](https://github.com/projhistoire/Projet-Histoire/wiki/Analyse-des-g%C3%A9n%C3%A9rations-et-des-nationalit%C3%A9s)
 
+### Analyse des données
+
+
