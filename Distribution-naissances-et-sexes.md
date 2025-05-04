@@ -4,14 +4,14 @@
 
 Sur le graphique ci-dessus, les années de naissance des astronautes sont représentées sur l’axe des abscisses, et leur effectif respectif sur l’axe vertical. De manière générale, on observe une montée progressive du nombre de naissances entre 1915 et 1930, avec une augmentation plus marquée à partir de cette dernière période. Le pic est atteint aux alentours de 1953–1956, avec environ une trentaine d’astronautes nés cette année-là. Par la suite, on constate une diminution progressive du nombre de naissances d’astronautes jusqu’en 1993.
 
-# Générations par tranche de 25 ans
+# Générations par tranches de 25 ans
 
 ![Générations de 25 ans](https://github.com/user-attachments/assets/c7681e8c-1fe1-46bf-a110-0acbe6f478eb)
 
 La figure ci-dessus représente les générations d’astronautes par tranches de 25 ans sur l’axe des abscisses, et les effectifs correspondants sur l’axe vertical. On constate, à première vue, que la génération la plus représentée est celle née entre 1950 et 1974, avec environ 400 individus, suivie de la génération née entre 1925 et 1949, qui en compte environ 320. On observe ensuite une nette diminution pour la génération de 1975 à 1999, avec moins de 150 astronautes.
 
 
-# Générations par tranche de 25 ans et répartition des sexes
+# Générations par tranches de 25 ans et répartition des sexes
 
 ![Génération de 25 ans et sexes](https://github.com/user-attachments/assets/9190fe9b-e6b9-493e-90ba-bfe3509e00d9)
 
@@ -20,6 +20,6 @@ Ce résultat permet d’émettre l’hypothèse que la profession s’est progre
 
 
 
-# Générations par tranche de 10 ans et répartition des sexes
+# Générations par tranches de 10 ans et répartition des sexes
 
 ![naissances_distribution_10ans_sexe](https://github.com/user-attachments/assets/0a63471f-8032-4d79-8283-024b34ea218f)
