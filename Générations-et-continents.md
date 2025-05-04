@@ -41,3 +41,20 @@ Enfin, la génération la plus récente (2000-2024) ne présente pas de résulta
 # AFC générations et continents
 
 ![AFC_générations_continents](https://github.com/user-attachments/assets/b81eb572-cf4c-450e-beea-e31f2b1dc3cd)
+
+Sur la figure ci-dessus sont représentés les résultats d’une analyse des correspondances. L’objectif est ici d’examiner les liens entre deux variables qualitatives : la génération des astronautes et leur continent de naissance.
+
+L’axe des abscisses (X) correspond à la première dimension, qui explique 74,07 % de l’information, tandis que l’axe des ordonnées (Y) représente la deuxième dimension, expliquant 20,05 % de l’information. Ensemble, ces deux dimensions permettent d’expliquer 94,12 % de la variance totale, ce qui garantit une bonne représentation des données sur le plan factoriel.
+
+D’un point de vue analytique, plus une génération et un continent sont proches dans l’espace représenté, plus leur association est forte.
+On observe tout d’abord que la première génération d’astronautes (1900–1924) est proche du continent eurasien, suggérant que les premiers astronautes provenaient majoritairement de cette région.
+
+La deuxième génération (1925–1949) présente également une forte association avec l’Eurasie et, dans une moindre mesure, avec l’Europe.
+La troisième génération (1950–1974) est très proche de l’Amérique du Nord, indiquant qu’un grand nombre d’astronautes de cette période sont nés sur ce continent.
+
+La quatrième génération (1975–1999) semble davantage associée à l’Océanie, bien que la proximité soit moins marquée que pour les générations précédentes.
+
+Enfin, la dernière génération (2000–2024) apparaît très éloignée de l’ensemble des continents. Cela s’explique probablement par un effectif encore très faible.
+
+Ainsi, on peut observer que la répartition géographique des astronautes a évolué au fil des générations, en passant d’une forte concentration en Eurasie à une prédominance nord-américaine, avant de s’élargir progressivement à d’autres continents. 
+
