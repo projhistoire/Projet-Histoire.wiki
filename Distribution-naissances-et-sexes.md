@@ -23,3 +23,5 @@ Ce résultat permet d’émettre l’hypothèse que la profession s’est progre
 # Générations par tranches de 10 ans et répartition des sexes
 
 ![naissances_distribution_10ans_sexe](https://github.com/user-attachments/assets/0a63471f-8032-4d79-8283-024b34ea218f)
+
+Ce dernier graphique présente les générations d’astronautes réparties par tranches de 10 ans, en indiquant la part respective d’hommes et de femmes. Ce découpage permet de constater une évolution progressive de la proportion de femmes au fil du temps. À partir de la génération née en 1964 et jusqu’à celle de 1984, les femmes deviennent proportionnellement plus nombreuses, marquant une ouverture croissante de la profession à la gent féminine.
