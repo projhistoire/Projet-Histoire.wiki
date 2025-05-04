@@ -20,6 +20,21 @@ Un autre élément notable est l’augmentation significative du nombre d’astr
 
 # Résidus Chi² 
 
+Sur la figure suivante sont représentés les résultats du test du Chi². L’objectif de ce test est de mesurer l’écart entre les effectifs observés d’astronautes selon les continents et les effectifs attendus au sein de chaque génération.
+
+Par exemple, lorsqu’il y a plus d’astronautes que prévu dans une cellule (surreprésentation), la valeur du résidu est positive et la case est colorée en rouge. À l’inverse, une sous-représentation (moins d’astronautes que prévu) se traduit par une valeur négative et une coloration bleue.
+
+Concernant la première génération (1900-1924), les valeurs des résidus sont globalement faibles, ce qui indique peu de différences entre les données observées et attendues. On note toutefois une surreprésentation modérée des astronautes originaires d’Europe (résidu de 2.3) et d’Eurasie (2.0).
+
+La génération suivante (1925-1949) présente peu de résultats très marqués, mais on observe une forte sous-représentation des astronautes asiatiques (-3.9) et une sous-représentation plus modérée des Européens (-1.5). En revanche, les astronautes originaires d’Eurasie sont légèrement surreprésentés (2.6).
+
+Pour les astronautes nés entre 1950 et 1974, on remarque une sous-représentation en Eurasie (-2.2) et une légère surreprésentation en Amérique du Nord (1.7).
+
+À l’inverse, la génération de 1975 à 1999 est marquée par une forte surreprésentation des astronautes asiatiques (6.8) et une sous-représentation notable des astronautes nord-américains (-3.4).
+
+Enfin, la génération la plus récente (2000-2024) ne présente pas de résultats très discriminants, à l’exception d’une surreprésentation modérée des astronautes originaires d’Asie (3.1).
+
+
 ![Résidus_ch2_continent_générations](https://github.com/user-attachments/assets/f636565b-d568-48ce-b817-73b764596592)
 
 
