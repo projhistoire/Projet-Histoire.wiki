@@ -1,4 +1,4 @@
-# Distribution générale des naissances par années
+# Distribution générale des naissances par année
 
 ![Distribution des naissances](https://github.com/user-attachments/assets/a6f7bebc-dab3-4647-84e0-499396ef2bcf)
 
