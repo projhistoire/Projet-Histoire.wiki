@@ -1,3 +1,5 @@
+Cette page passe en revue les résultats principaux obtenus à l'aide de ce carnet python : [Carnet naissances](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_distribution_naissances_triplestore.ipynb)
+
 # Distribution générale des naissances par année
 
 ![Distribution des naissances](https://github.com/user-attachments/assets/a6f7bebc-dab3-4647-84e0-499396ef2bcf)
