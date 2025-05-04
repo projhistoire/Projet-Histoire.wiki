@@ -8,7 +8,7 @@ Sur le graphique ci-dessus, les années de naissance des astronautes sont repré
 
 ![Générations de 25 ans](https://github.com/user-attachments/assets/c7681e8c-1fe1-46bf-a110-0acbe6f478eb)
 
-Cette figure ci-dessus représente les générations d’astronautes par tranches de 25 ans sur l’axe des abscisses et les effectifs sur l’axe vertical. L’on peut constater à première vue que la génération la plus importante est celle se situant entre 1950-1974, suivi de celle allant de 1925 à 1949. Ces deux générations ont respectivement environ 400 individus et 320. Par la suite, une diminution nette pour la génération de 1975-1999 est présente avec moins de 150 individus.  
+La figure ci-dessus représente les générations d’astronautes par tranches de 25 ans sur l’axe des abscisses, et les effectifs correspondants sur l’axe vertical. On constate, à première vue, que la génération la plus représentée est celle née entre 1950 et 1974, avec environ 400 individus, suivie de la génération née entre 1925 et 1949, qui en compte environ 320. On observe ensuite une nette diminution pour la génération de 1975 à 1999, avec moins de 150 astronautes.
 
 
 # Générations par tranche de 25 ans et répartition des sexes
