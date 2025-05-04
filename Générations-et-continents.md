@@ -1,5 +1,9 @@
-# Fréquences continents
-![Fréquences_continents](https://github.com/user-attachments/assets/032334b0-e78c-4816-a3af-16a3423bf36e)
+
+Cette page met en avant les résultats importants provenant du carnet python suivant : 
+
+* [Distribution continents 1](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_distribution_continents_triplestore.ipynb)
+* [Distribution continents 2 ](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_bivariee_generations_continents_triplestore.ipynb)
+* [Distribution continents 3](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_AFC_generations_continents_triplestore.ipynb)
 
 # Répartition des générations en fonction des continents
 
