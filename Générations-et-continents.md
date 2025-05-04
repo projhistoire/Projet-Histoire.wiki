@@ -8,8 +8,11 @@ Cette page met en avant les résultats importants provenant du carnet python sui
 # Répartition des générations en fonction des continents
 
 Sur le graphique ci-dessous, la population des astronautes est répartie par génération de 25 ans. La structure des générations selon le continent de provenance y est également représentée.
+
 L’axe des abscisses indique les différentes générations, tandis que l’axe des ordonnées représente les effectifs par génération, en fonction du continent d’origine.
+
 On peut constater une surreprésentation marquée des astronautes originaires du nord des États-Unis. Par la suite, l’Eurasie occupe également une place importante dans la répartition géographique des astronautes. Les continents comptant le moins d’astronautes sont l’Afrique, l’Amérique du Sud et l’Océanie.
+
 Un autre élément notable est l’augmentation significative du nombre d’astronautes provenant d’Amérique du Nord et d’Eurasie au cours des générations 1925-1949 et 1950-1974.
 
 
