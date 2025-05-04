@@ -15,6 +15,10 @@ La figure ci-dessus représente les générations d’astronautes par tranches d
 
 ![Génération de 25 ans et sexes](https://github.com/user-attachments/assets/9190fe9b-e6b9-493e-90ba-bfe3509e00d9)
 
+Sur ce graphique sont représentées les générations d’astronautes par tranches de 25 ans, ainsi que la répartition des hommes et des femmes au sein de ces dernières. On peut constater que la génération comptant le plus d’astronautes, celle de 1950 à 1974, est également celle qui comprend le plus de femmes. Elle est suivie par la génération allant de 1975 à 1999.
+Ce résultat permet d’émettre l’hypothèse que la profession s’est progressivement ouverte aux femmes dans les générations récentes. En effet, malgré un effectif global plus faible, la proportion de femmes y est relativement élevée.
+
+
 
 # Générations par tranche de 10 ans et répartition des sexes
 
