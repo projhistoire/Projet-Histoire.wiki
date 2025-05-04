@@ -18,7 +18,7 @@ Un autre élément notable est l’augmentation significative du nombre d’astr
 
 ![Générations et continents](https://github.com/user-attachments/assets/0a79b712-c167-4b01-ae8c-43235fe1b536)
 
-# Résidus Ch^2 
+# Résidus Chi² 
 
 ![Résidus_ch2_continent_générations](https://github.com/user-attachments/assets/f636565b-d568-48ce-b817-73b764596592)
 
