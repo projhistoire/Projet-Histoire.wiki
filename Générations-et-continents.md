@@ -1,5 +1,5 @@
 
-Cette page met en avant les résultats importants provenant du carnet python suivant : 
+Cette page met en avant les résultats importants provenant des carnets python suivant : 
 
 * [Distribution continents 1](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_distribution_continents_triplestore.ipynb)
 * [Distribution continents 2 ](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_bivariee_generations_continents_triplestore.ipynb)
