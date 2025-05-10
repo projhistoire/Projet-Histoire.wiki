@@ -1,5 +1,6 @@
-# Graphe de réseau du Top 10 des universités les plus fréquentées par les astronautes
+# Graphe de réseau du Top 10 des lieux de formation les plus fréquentées par les astronautes
 
-![image](https://github.com/user-attachments/assets/c86d2f67-af26-49a8-92c1-86ba0039f2e3)
+![image](https://github.com/user-attachments/assets/b4dab3e7-aa95-4552-b7bd-96b02ce43923)
+
 
 
