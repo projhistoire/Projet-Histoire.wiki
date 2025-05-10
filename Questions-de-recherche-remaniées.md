@@ -4,9 +4,11 @@ Avec l'avancement de ce projet, les questions de départ que nous avions formul�
 
 Ainsi, uniquement les questions de recherche suivantes aurons une réponse dans les pages wiki suivantes : 
 
-* Comment les naissances des astronautes sont-elles réparties au cours du temps ?
+* Comment les naissances des astronautes sont-elles réparties au fil du temps ?
 
 * Comment la proportion d'hommes et de femmes astronautes a-t-elle évolué au fil des années ?
 
 * Quelles sont les origines géographiques des astronautes ?
+
+* Quels sont les lieux de formation les plus fréquentés par les astronautes?
 
