@@ -51,7 +51,7 @@ Cela confirme en partie les éléments que nous avions mis en avant précédemme
 
 Sur le graphe, ces différentes communautés sont représentées de différentes couleurs. Les lieux de formation internes à une communauté sont reliés d’une arrête grise claire. Les liens externes entre un lieu de formation et une autre communauté sont représentés en noir. 
 
-À ce titre, peu de liens externes entre les différentes communautés sont présents. Cela veut dire que peu de lieux de formations se trouvent dans plusieurs communautés de lieux de formation : 
+À ce titre, peu de liens externes entre les différentes communautés sont présents. Cela veut dire que peu de lieux de formations se trouvent dans plusieurs communautés de lieux de formation. 
 
 Nombre de liens externes entre communautés :
 -	Entre 'Enseignement secondaire & universités généralistes US' et 'Formations militaires et techniques aéronautiques US' : 29 liens
