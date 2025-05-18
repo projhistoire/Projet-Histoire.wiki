@@ -35,6 +35,35 @@ Ces lieux de formation sont destinés aux officiers, pilotes, ingénieurs. Les �
 
 ![image](https://github.com/user-attachments/assets/2ecd94c6-c431-458d-bb03-0609038d8db0)
 
+Afin d’approfondir l’analyse précédente, nous avons produit un graphe illustrant les 5 communautés principales de lieux de formation des astronautes. 
+
+Pour ce faire, nous avons employé la méthode Louvain afin de constituer ces communautés. 
+
+Après avoir identité les 5 communautés principales, nous avons effectué une analyse à l’aide de ChatGPT afin de déterminer les caractéristiques communes des lieux de formation de ces communautés. Nous avons identifié les communautés suivantes : 
+
+-	Enseignement secondaire & universités généralistes US
+-	Institutions militaires et écoles d’aviation Russie / CEI
+-	Formations militaires et techniques aéronautiques US
+-	Universités prestigieuses et établissements civils régionaux US
+-	Universités de prestige & recherche
+
+Cela confirme en partie les éléments que nous avions mis en avant précédemment, notamment concernant les lieux de formation civils et militaires. Cette analyse permet de montrer des différences en termes de type d’université et de lieux géographiques. L’on peut constater la présence d’instituts de formation russes et américains. 
+
+Sur le graphe, ces différentes communautés sont représentées de différentes couleurs. Les lieux de formation internes à une communauté sont reliés d’une arrête grise claire. Les liens externes entre un lieu de formation et une autre communauté sont représentés en noir. 
+
+À ce titre, peu de liens externes entre les différentes communautés sont présents. Cela veut dire que peu de lieux de formations se trouvent dans plusieurs communautés de lieux de formation : 
+
+Nombre de liens externes entre communautés :
+-	Entre 'Enseignement secondaire & universités généralistes US' et 'Formations militaires et techniques aéronautiques US' : 29 liens
+-	Entre 'Enseignement secondaire & universités généralistes US' et 'Universités prestigieuses et établissements civils régionaux US' : 10 liens
+-	Entre 'Formations militaires et techniques aéronautiques US' et 'Universités prestigieuses et établissements civils régionaux US' : 10 liens
+-	Entre 'Enseignement secondaire & universités généralistes US' et 'Universités de prestige & recherche' : 6 liens
+-	Entre 'Universités prestigieuses et établissements civils régionaux US' et 'Universités de prestige & recherche' : 3 liens
+-	Entre 'Formations militaires et techniques aéronautiques US' et 'Universités de prestige & recherche' : 2 liens
+
+En somme, l’analyse montre que les liens les plus importants entre les communautés de lieux de formations se trouvent entre les lieux d’enseignement civil généraliste américain et les lieux de formation militaire et technique aéronautique américains avec 29 liens. Le faible nombre global de liens entre les communautés indique que les frontières entre ces groupes sont relativement bien définies, ce qui témoigne d’une spécialisation ou d’une segmentation marquée des parcours de formation.
+
+
 
 
 
