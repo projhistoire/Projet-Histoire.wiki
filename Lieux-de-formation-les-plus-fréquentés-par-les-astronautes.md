@@ -4,7 +4,7 @@ Résultats des carnets python réseau :
 * [1](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/graph_reseau_astronautes.ipynb)
 * [2](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/Graph_reseau_communaut%C3%A9.ipynb)
 
-![image](https://github.com/user-attachments/assets/6970b49b-a7cd-46e2-ba7a-ceb0e4c161ca)
+![image](https://github.com/user-attachments/assets/2edcca75-3fab-48aa-93da-4933e72f2a1c)
 
 # Graphe de réseau des 5 plus grandes communautés de lieux de formation (méthode Louvain)
 
