@@ -1,6 +1,6 @@
 # Graphe de réseau du Top 10 des lieux de formation les plus fréquentés par les astronautes
 
-Résultats des carnets python réseau : 
+Résultats des carnets python réseau suivants : 
 * [1](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/graph_reseau_astronautes.ipynb)
 * [2](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/Graph_reseau_communaut%C3%A9.ipynb)
 
