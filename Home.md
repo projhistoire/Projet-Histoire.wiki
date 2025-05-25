@@ -2,6 +2,9 @@
 
 ![image](https://github.com/user-attachments/assets/017adbf1-2f85-4906-94b8-a9585dfe801c)
 
+[_Source image]_(https://www.kidsnews.com.au/moon-landing/after-a-tricky-landing-neil-armstrong-becomes-the-first-man-in-history-to-walk-on-the-moon/news-story/3fcd878d6f3dcb973627ee8d99fc4894)
+
+
 
 Ce projet a pour objectif d’analyser l'évolution des profils des astronautes au fil du temps, en tenant compte de leur âge, sexe, nationalité, parcours académique et des lieux de formation. Il examine également l'évolution du nombre de missions spatiales par astronaute, en identifiant les tendances à la hausse ou à la baisse. Une attention particulière est portée à la proportion d'astronautes ayant participé à des sorties extravéhiculaires. En parallèle, l’étude explore les changements dans les centres de formation et d'entraînement au cours des décennies, ainsi que les périodes marquées par une augmentation significative du nombre d’astronautes. Certains des éléments mentionnés ne pourrons malheureusement pas être étudiés comme nous le verrons.
 
