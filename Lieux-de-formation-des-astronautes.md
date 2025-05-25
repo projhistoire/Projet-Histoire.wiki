@@ -3,6 +3,7 @@
 Résultats des carnets python réseau suivants : 
 * [1](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/graph_reseau_astronautes.ipynb)
 * [2](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/Graph_reseau_communaut%C3%A9.ipynb)
+* [3](https://github.com/projhistoire/Projet-Histoire/blob/main/notebooks_jupyter/wdt_organisations_networks.ipynb)
 
 ![image](https://github.com/user-attachments/assets/2edcca75-3fab-48aa-93da-4933e72f2a1c)
 
