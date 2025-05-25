@@ -65,9 +65,26 @@ Nombre de liens externes entre communautés :
 En somme, l’analyse montre que les liens les plus importants entre les communautés de lieux de formations se trouvent entre les lieux d’enseignement civil généraliste américain et les lieux de formation militaire et technique aéronautique américains avec 29 liens. Le faible nombre global de liens entre les communautés indique que les frontières entre ces groupes sont relativement bien définies, ce qui témoigne d’une spécialisation ou d’une segmentation marquée des parcours de formation.
 
 
-# 
+# Relation entre l’influence et l’intermédiarité des universités selon leur type et le nombre d’astronautes qui y ont étudié
 
 ![image](https://github.com/user-attachments/assets/428715a3-899d-4e40-9d49-15fd543c9a78)
+
+Ce graphique ci-dessus représente les universités des astronautes en fonction de quatre éléments : 
+
+1.	Eigenvector qui mesure comment l’institution est importante dans le réseau. Plus une université est connectée à d’autres universités importantes, plus cette valeur augmente.
+2.	Betweenness qui mesure la manière dont les universités sont centrales dans le réseau, si une université est intermédiaire par rapport aux autres.
+3.	Nombre d’astronautes par université. Plus les cercles sont grands et plus ils contiennent d’astronautes.
+4.	Type d’université : public, privée, autre.
+
+En termes d’importance dans le réseau, l’université de Cornell et Stanford obtiennent une valeur d’eigenvector élevé. Par ailleurs, cette même université de Stanford obtient un score important de betweenness, ce qui indique également que cette université joue un rôle d’intermédiaire par rapport aux autres universités du réseau. 
+
+D’autres institutions se dégagent par leur centralité, comme l’université de Houston, Rice et la Naval Postgraduate School. Ces institutions obtiennent un score de betweeness relativement élevé, mais leur eigenvector est assez faible. Ainsi, ces universités ont davantage un rôle d’intermédiaire, sans être très connectées aux autres institutions. 
+
+Pour terminer, le graphique indique qu’un nombre important d’institutions se trouvent avec des scores faibles pour les deux mesures (eigenvector et betweenness). Ce sont des établissements peu influents, toutefois ces derniers regroupent un nombre plus ou moins élevé d’astronautes. 
+
+Concernant le type d’université, l’on constate que les universités privées sont davantage représentées parmi les scores élevés de eigenvector et dans une moindre mesure de betweenness. Ainsi, les universités privées semblent à la fois être centrales et importantes dans le réseau par rapport aux universités publiques.
+
+
 
 
 
