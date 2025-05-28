@@ -65,7 +65,7 @@ Nombre de liens externes entre communautés :
 En somme, l’analyse montre que les liens les plus importants entre les communautés de lieux de formations se trouvent entre les lieux d’enseignement civil généraliste américain et les lieux de formation militaire et technique aéronautique américains avec 29 liens. Le faible nombre global de liens entre les communautés indique que les frontières entre ces groupes sont relativement bien définies, ce qui témoigne d’une spécialisation ou d’une segmentation marquée des parcours de formation.
 
 
-# Relation entre l’influence et l’intermédiarité des universités selon leur type et le nombre d’astronautes qui y ont étudié
+# Relation entre l’influence et l’intermédiarité des universités selon leur type et le nombre d’astronautes qui y ont étudié (période 1941-1960)
 
 ![image](https://github.com/user-attachments/assets/428715a3-899d-4e40-9d49-15fd543c9a78)
 
