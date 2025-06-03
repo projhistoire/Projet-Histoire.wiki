@@ -13,3 +13,5 @@ Ainsi, uniquement les questions de recherche suivantes aurons une réponse dans 
 * Quels sont les lieux de formation les plus fréquentés par les astronautes?
 
 * Dans quels types d'établissements scolaires les astronautes ont-ils étudié ?
+
+* Comment les universités fréquentées par les astronautes se distinguent-elles en termes de position et de rôle dans le réseau des établissements de formation ?
