@@ -32,7 +32,6 @@ Pour les astronautes nés entre 1950 et 1974, on remarque une sous-représentati
 
 À l’inverse, la génération de 1975 à 1999 est marquée par une forte surreprésentation des astronautes asiatiques (6.8) et une sous-représentation notable des astronautes nord-américains (-3.4).
 
-Enfin, la génération la plus récente (2000-2024) ne présente pas de résultats très discriminants, à l’exception d’une surreprésentation modérée des astronautes originaires d’Asie (3.1).
 
 
 ![Résidus_ch2_continent_générations](https://github.com/user-attachments/assets/f636565b-d568-48ce-b817-73b764596592)
@@ -54,7 +53,6 @@ La troisième génération (1950–1974) est très proche de l’Amérique du No
 
 La quatrième génération (1975–1999) semble davantage associée à l’Océanie, bien que la proximité soit moins marquée que pour les générations précédentes.
 
-Enfin, la dernière génération (2000–2024) apparaît très éloignée de l’ensemble des continents. Cela s’explique probablement par un effectif encore très faible.
 
 Ainsi, on peut observer que la répartition géographique des astronautes a évolué au fil des générations, en passant d’une forte concentration en Eurasie à une prédominance nord-américaine, avant de s’élargir progressivement à d’autres continents. 
 
