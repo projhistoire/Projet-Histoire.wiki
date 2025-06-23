@@ -36,7 +36,7 @@ Ainsi, uniquement les questions de recherche suivantes auront une réponse dans 
 
 # Informations à collecter 
 
-* Formation des astronautes
+* Formations des astronautes
 * Sexe des astronautes
 * Lieux de formation des astronautes
 * Date de naissance de astronautes
