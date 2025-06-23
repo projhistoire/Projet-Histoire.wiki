@@ -20,9 +20,7 @@ Ce projet vise à développer, à travers une approche exploratoire, un modèle 
 
 # Questionnement remanié 
 
-Avec l'avancement de ce projet, les questions de départ que nous avions formulées ne pourront pas toutes obtenir de réponses, soit en raison d’un manque de données disponibles, soit en raison d’un manque de temps.
-
-Ainsi, uniquement les questions de recherche suivantes aurons une réponse dans les pages wiki suivantes :
+Ainsi, uniquement les questions de recherche suivantes auront une réponse dans les pages wiki suivantes :
 
 * Comment les naissances des astronautes sont-elles réparties au fil du temps ?
 
