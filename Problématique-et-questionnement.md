@@ -35,3 +35,12 @@ Ainsi, uniquement les questions de recherche suivantes aurons une réponse dans 
 * Dans quels types d'établissements scolaires les astronautes ont-ils étudié ?
 
 * Comment les universités fréquentées par les astronautes se distinguent-elles en termes de position et de rôle dans le réseau des établissements de formation ?
+
+# Informations à collecter 
+
+* Formation des astronautes
+* Sexe des astronautes
+* Lieux de formation des astronautes
+* Date de naissance de astronautes
+* Origines géographiques des astronautes
+
