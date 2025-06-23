@@ -20,7 +20,7 @@ Ce projet vise à développer, à travers une approche exploratoire, un modèle 
 
 # Questionnement remanié 
 
-Avec l'avancement de ce projet, les questions de départ que nous avions formulé ne pourront pas toutes obtenir des réponses et cela soit en raison du manque de données disponibles soit en raison de manque de temps.
+Avec l'avancement de ce projet, les questions de départ que nous avions formulées ne pourront pas toutes obtenir de réponses, soit en raison d’un manque de données disponibles, soit en raison d’un manque de temps.
 
 Ainsi, uniquement les questions de recherche suivantes aurons une réponse dans les pages wiki suivantes :
 
